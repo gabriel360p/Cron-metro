@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronometro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+
+        <div class="main-container">
+
+
+            <div class="controller-cronometro">
+                <p class="cronometro-display">
+                    0:0:0
+                </p>
+            </div>
+
+            <div class="btn-container">
+                <button class="star-btn" onclick="rodar_cronometro_principal()" type="button">Iniciar</button>
+                <button class="stop-btn" type="button" onclick="stop_cronometro_principal()">Pausar</button>
+                <button class="pinTime-btn" type="button" onclick="time_mark()">Marcar</button>
+                <button class="clear-btn" type="button" onclick="zerar_cronometro()">Zerar</button>
+            </div>
+
+            <div class="container-timer-mark">
+                <p class="cronometro-display-time-mark">
+
+                </p>
+            </div>
+        </div>
+
+
+    </main>
+
+
+</body>
+<script src="script.js"></script>
+
+</html>
